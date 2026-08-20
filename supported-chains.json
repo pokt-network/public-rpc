@@ -1,7 +1,7 @@
 {
   "$schema": "./supported-chains.schema.json",
-  "version": "1.0.0",
-  "updated_at": "2026-06-17",
+  "version": "1.1.0",
+  "updated_at": "2026-08-20",
   "gateway_base_url": "https://api.pocket.network",
   "chains": [
     {
@@ -310,6 +310,13 @@
       "slug": "poly-zkevm",
       "protocol": "evm",
       "url": "https://poly-zkevm.api.pocket.network",
+      "network": "mainnet"
+    },
+    {
+      "name": "Robinhood Chain",
+      "slug": "robinhood",
+      "protocol": "evm",
+      "url": "https://robinhood.api.pocket.network",
       "network": "mainnet"
     },
     {
